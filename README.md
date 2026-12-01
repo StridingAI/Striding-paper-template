@@ -1,5 +1,7 @@
 # Striding Paper Template
 
+[查看模板预览 PDF](preview.pdf)
+
 用于新工作 arXiv 预印本的单栏 LaTeX 模板，沿用 ProgressFlip arXiv 版的视觉设计。模板样式代码重新整理为独立文档类，无需 ProgressFlip 仓库或外部同步脚本。
 
 ## 默认外观
