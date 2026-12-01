@@ -1,4 +1,4 @@
-# arXiv Paper Template
+# Striding Paper Template
 
 用于新工作 arXiv 预印本的单栏 LaTeX 模板，沿用 ProgressFlip arXiv 版的视觉设计。模板样式代码重新整理为独立文档类，无需 ProgressFlip 仓库或外部同步脚本。
 
@@ -68,7 +68,7 @@ python3 tools/package_arxiv.py
 本目录为独立 Git 仓库，默认分支 `main`，未配置远程仓库。创建空的 GitHub 仓库后：
 
 ```bash
-git remote add origin https://github.com/YOUR_ACCOUNT/arxiv-paper-template.git
+git remote add origin https://github.com/YOUR_ACCOUNT/striding-paper-template.git
 git push -u origin main
 ```
 
