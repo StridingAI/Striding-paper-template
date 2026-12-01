@@ -49,8 +49,10 @@
 \renewcommand{\maketitle}{%
   \begingroup
   \ifdefempty{\paper@logo}{}{%
-    \noindent\hfill\paper@logo\par\vspace{1.5mm}%
-    \hrule height 0.8pt\vspace{3.4mm}}
+    \vspace*{-19.9mm}%
+    \noindent\hfill\raisebox{-0.5\height}{\paper@logo}%
+    \par\vskip 1.3mm
+    \hrule height 0.8pt\vskip 5.4mm}
   \begin{tcolorbox}[enhanced,colback=paperbackground,colframe=paperbackground,
     coltext=black,boxrule=0pt,arc=1mm,left=6mm,right=6mm,top=2.6mm,bottom=2mm,before skip=0pt]
     \setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\setstretch{0.98}
