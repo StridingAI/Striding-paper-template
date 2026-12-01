@@ -1,0 +1,38 @@
+\documentclass{paperstyle}
+% Edit these settings for each new project.
+\title{ProjectName: A Clear and Descriptive Paper Title}
+\author{Alice Example\textsuperscript{1,*}, Bob Example\textsuperscript{1,*},
+  Charlie Example\textsuperscript{2,\ensuremath{\dagger}}}
+\affiliations{\textsuperscript{1}University or Research Institute\quad
+  \textsuperscript{2}Research Laboratory}
+\authornotes{\textsuperscript{*}Equal contribution\quad
+  \textsuperscript{\ensuremath{\dagger}}Corresponding author}
+\headerlogo{\includegraphics[width=29mm,trim=449.1bp 75.8bp 0bp 99.2bp,clip]{figs/logo_striding_wordmark_source.png}}
+% To use your own logo: \headerlogo{\includegraphics[width=29mm]{figs/lab-wordmark.pdf}}
+% To omit the header logo: \headerlogo{}
+\projecturl{https://example.org/project}
+\paperdate{December 1, 2026} % Use a fixed date, not \today.
+\renewcommand{\papertitleplain}{ProjectName: A Clear and Descriptive Paper Title}
+\renewcommand{\paperauthorsplain}{Alice Example, Bob Example, Charlie Example}
+\renewcommand{\paperkeywords}{machine learning, robotics}
+\input{sections/abstract}
+\begin{document}
+\maketitle
+% Optional first-page overview. Remove this block if you do not need a teaser.
+\begin{figure}[!htbp]
+  \centering
+  \input{figs/example-overview}
+  \caption{\textbf{Overview.} Replace this schematic with your project's main figure.
+  Describe the visual elements and the main message.}
+  \label{fig:overview}
+\end{figure}
+\input{sections/introduction}
+\input{sections/related-work}
+\input{sections/method}
+\input{sections/experiments}
+\input{sections/conclusion}
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\startappendix
+\input{sections/appendix}
+\end{document}
